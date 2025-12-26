@@ -7,25 +7,25 @@
       {
         "nome": "Agachamento frontal com halter",
         "repeticoes": "3/12",
-        "urlImagem": "",
+        "urlImagem": "imagens/exercicios/Agachamento-frontal-com-halteres.png",
         "observacoes": "Carga: 10/10/10. Intervalo: 50s. Aquecimento: no primeiro exercício com pouco peso fazer 20 repetições."
       },
       {
         "nome": "Leg horizontal",
         "repeticoes": "12/10/8",
-        "urlImagem": "",
+        "urlImagem": "imagens/exercicios/legPress.png",
         "observacoes": "Carga: 40/50/50. Intervalo: 50s. Série 1 e 2: reps rápidas. Série 3: 8 reps lentas com mais peso."
       },
       {
         "nome": "Cadeira flexora",
         "repeticoes": "12/12/10/10",
-        "urlImagem": "",
+        "urlImagem": "imagens/exercicios/CadeiraFlexora.png",
         "observacoes": "Carga: 20/20/20/20. Intervalo: 50s. Séries 1 e 2: 12 repetições rápidas. Séries 3 e 4: 10 repetições lentas."
       },
       {
         "nome": "Mesa flexora",
         "repeticoes": "3/8",
-        "urlImagem": "",
+        "urlImagem": "imagens/exercicios/mesa-flexora.png",
         "observacoes": "Carga: 2,5-5/2,5-5/2,5-5. Intervalo: 50s."
       },
       {
