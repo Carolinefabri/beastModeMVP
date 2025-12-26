@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Meus Treinos</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="header-top">
+            <div class="header-title">💪 Meus Treinos</div>
+            <div class="header-icon">🏋️</div>
+        </div>
+
+        <div class="seletores">
+            <div class="seletor-wrapper">
+                <div class="seletor-label">Fase</div>
+                <select id="selectFase">
+                    <option value="1">Fase 1</option>
+                    <option value="2">Fase 2</option>
+                    <option value="3">Fase 3</option>
+                    <option value="4">Fase 4</option>
+                    <option value="5">Fase 5</option>
+                    <option value="6">Fase 6</option>
+                    <option value="7">Fase 7</option>
+                    <option value="8">Fase 8</option>
+                </select>
+            </div>
+
+            <div class="seletor-wrapper">
+                <div class="seletor-label">Dia</div>
+                <select id="selectDia">
+                    <option value="1">Segunda</option>
+                    <option value="2">Terça</option>
+                    <option value="3">Quarta</option>
+                    <option value="4">Quinta</option>
+                    <option value="5">Sexta</option>
+                    <option value="6">Sábado</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="info-rapida">
+            <div class="info-item">
+                <span>📋</span>
+                <span id="totalExercicios">0 exercícios</span>
+            </div>
+            <!-- <div class="info-item">
+                <span>⏱️</span>
+                <span id="tempoEstimado">0 min</span>
+            </div> -->
+        </div>
+    </div>
+
+    <!-- CONTEÚDO -->
+    <div class="conteudo">
+        <div id="resumoTreino" class="resumo-treino" style="display:none;">
+            <div class="resumo-grid">
+                <div>
+                    <div class="resumo-item-valor" id="resumoExercicios">0</div>
+                    <div class="resumo-item-label">Exercícios</div>
+                </div>
+                <div>
+                    <div class="resumo-item-valor" id="resumoSeries">0</div>
+                    <div class="resumo-item-label">Séries</div>
+                </div>
+                <div>
+                    <div class="resumo-item-valor" id="resumoTempo"></div>
+                    <!-- <div class="resumo-item-label">Min</div> -->
+                </div>
+            </div>
+        </div>
+
+        <div class="treino-header" id="treinoHeader" style="display:none;">
+            <div class="treino-titulo" id="treinoTitulo"></div>
+            <div class="treino-subtitulo" id="treinoSubtitulo"></div>
+        </div>
+
+        <div id="listaExercicios" class="lista-exercicios"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>
