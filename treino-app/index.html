@@ -3,18 +3,25 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Meus Treinos</title>
+    <title>Best Mode ON</title>
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="imagens/logo3.png">
 </head>
 <body>
 
     <!-- HEADER -->
-    <div class="header">
+    <header class="header">
         <div class="header-top">
-            <div class="header-title">💪 Meus Treinos</div>
-            <div class="header-icon">🏋️</div>
+            <div class="header-text">
+                <div class="header-title">Best Mode ON</div>
+                <div class="header-frase" id="fraseDiaria"></div>
+            </div>
+
+            <div class="header-icon">
+                <img src="imagens/logo3.png" alt="Logo Best Mode ON">
+            </div>
         </div>
 
         <div class="seletores">
@@ -50,15 +57,11 @@
                 <span>📋</span>
                 <span id="totalExercicios">0 exercícios</span>
             </div>
-            <!-- <div class="info-item">
-                <span>⏱️</span>
-                <span id="tempoEstimado">0 min</span>
-            </div> -->
         </div>
-    </div>
+    </header>
 
     <!-- CONTEÚDO -->
-    <div class="conteudo">
+    <main class="conteudo">
         <div id="resumoTreino" class="resumo-treino" style="display:none;">
             <div class="resumo-grid">
                 <div>
@@ -69,10 +72,6 @@
                     <div class="resumo-item-valor" id="resumoSeries">0</div>
                     <div class="resumo-item-label">Séries</div>
                 </div>
-                <div>
-                    <div class="resumo-item-valor" id="resumoTempo"></div>
-                    <!-- <div class="resumo-item-label">Min</div> -->
-                </div>
             </div>
         </div>
 
@@ -82,9 +81,19 @@
         </div>
 
         <div id="listaExercicios" class="lista-exercicios"></div>
-    </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <span>© <span id="anoAtual"></span> • Desenvolvido por Caroline  Fabri</span>
+        </div>
+    </footer>
 
     <!-- JS -->
     <script src="js/app.js"></script>
+    <script>
+        document.getElementById('anoAtual').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
